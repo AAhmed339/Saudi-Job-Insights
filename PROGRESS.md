@@ -19,7 +19,7 @@ Last updated: 2026-12-11. A copy of this file is placed in every project reposit
 | 2 | GameScope-Analytics | Complete, tested locally | 22 passed | No (blocked) |
 | 3 | ArabicDoc-AI | Complete, tested locally | 33 passed | No (blocked) |
 | 4 | Saudi-Job-Insights | Complete, tested locally | 15 passed | No (blocked) |
-| 5 | Smart-Maintenance-AI | Not started | – | – |
+| 5 | Smart-Maintenance-AI | Complete, tested locally | 16 passed | No (blocked) |
 
 ## Project 2: GameScope checklist
 
@@ -59,7 +59,25 @@ Last updated: 2026-12-11. A copy of this file is placed in every project reposit
 - [x] Tests, CI, README EN/AR, guide, career content, data dictionary
 - [ ] Push / deploy (blocked)
 
+## Project 5: Smart-Maintenance-AI checklist
+
+- [x] Documented synthetic simulator (10 buildings, 592 assets, 33 technicians, 8,470 work orders) with a ground-truth file
+- [x] AI4I 2020 (UCI, CC BY 4.0) with checksum
+- [x] 11 quality checks; SQLite star schema; 4 views (LAG/ROW_NUMBER/RANK); 12 named SQL queries
+- [x] KPIs: SLA, MTTR, MTBF, FTF, repeat, cost, parts; daily/weekly/monthly reports and a CLI
+- [x] Bilingual ticket classifier (0.914 vs 0.823 rules), risk model (PR-AUC 0.46 vs 0.386), AI4I (PR-AUC 0.881)
+- [x] Streamlit app (7 pages, AR/EN), 9 screenshots
+- [x] Power BI kit (not a PBIX), CI, pinned deps, .env.example
+- [x] README EN/AR, data README, GUIDE_AR, CAREER_CONTENT
+- [ ] Push to GitHub / public / Streamlit Cloud / PBIX (blocked: needs the owner)
+
+## Final packaging (2026-12-11)
+
+- GameScope-Analytics: added the missing Power BI build kit (`dashboards/powerbi/`) and `scripts/export_powerbi.py`. Nothing else was rebuilt.
+- ArabicDoc-AI is a document Q&A app, so it has no Power BI kit (no BI star schema). Evaluation is in its reports.
+- Each project zip holds every git-tracked file plus the `.git` history. Git-ignored files are left out: SQLite `.db` files (run `scripts/run_pipeline.py`) and raw downloads that the scripts fetch again from the documented source.
+- `All-Projects.zip` holds the five project zips and this file.
+
 ## Resume point
 
-Next: project 5, Smart-Maintenance-AI (documented synthetic data only). Allowed data and model hosts: archive.ics.uci.edu, huggingface.co,
-us.aws.cdn.hf.co, cdn-lfs.hf.co, cas-bridge.xethub.hf.co, open.data.gov.sa, www.stats.gov.sa.
+All five projects are built and tested locally and delivered as zips. Remaining work needs the owner: GitHub repo creation (Administration: Read and write for the Claude GitHub App, or create the empty repos), public visibility, Streamlit Cloud deploys and building the PBIX files from the kits. When the repos exist: `git remote add origin https://github.com/AAhmed339/<repo>.git && git push -u origin main` in each project folder.
