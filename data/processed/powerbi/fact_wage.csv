@@ -1,0 +1,145 @@
+﻿period,breakdown,member,nationality,sex,value
+2026Q2,activity_group,Agriculture,Saudi,Male,9476.17637904202
+2026Q2,activity_group,Agriculture,Saudi,Female,4684.949464922711
+2026Q2,activity_group,Agriculture,Saudi,Total,8396.625987943737
+2026Q2,activity_group,Agriculture,Non-Saudi,Male,2147.501652499325
+2026Q2,activity_group,Agriculture,Non-Saudi,Female,1200.0
+2026Q2,activity_group,Agriculture,Non-Saudi,Total,2147.099724914518
+2026Q2,activity_group,Agriculture,Total,Male,2324.782093647779
+2026Q2,activity_group,Agriculture,Total,Female,4491.23245367771
+2026Q2,activity_group,Agriculture,Total,Total,2340.802422284687
+2026Q2,activity_group,Industry,Saudi,Male,11749.373947261869
+2026Q2,activity_group,Industry,Saudi,Female,6096.07748401777
+2026Q2,activity_group,Industry,Saudi,Total,10679.02266899169
+2026Q2,activity_group,Industry,Non-Saudi,Male,5074.661475647529
+2026Q2,activity_group,Industry,Non-Saudi,Female,8203.851021515096
+2026Q2,activity_group,Industry,Non-Saudi,Total,5085.018256188021
+2026Q2,activity_group,Industry,Total,Male,5782.477672861627
+2026Q2,activity_group,Industry,Total,Female,6321.677287328741
+2026Q2,activity_group,Industry,Total,Total,5797.028983626454
+2026Q2,activity_group,Services,Saudi,Male,12165.107520770014
+2026Q2,activity_group,Services,Saudi,Female,9616.36644303942
+2026Q2,activity_group,Services,Saudi,Total,11540.918204125337
+2026Q2,activity_group,Services,Non-Saudi,Male,3969.94404355362
+2026Q2,activity_group,Services,Non-Saudi,Female,2336.040533574271
+2026Q2,activity_group,Services,Non-Saudi,Total,3777.0905877900127
+2026Q2,activity_group,Services,Total,Male,5927.743436925196
+2026Q2,activity_group,Services,Total,Female,5481.429509452574
+2026Q2,activity_group,Services,Total,Total,5859.873774009256
+2026Q2,activity_group,Undefined,Saudi,Male,7000.0
+2026Q2,activity_group,Undefined,Saudi,Female,1500.0
+2026Q2,activity_group,Undefined,Saudi,Total,3256.066411238825
+2026Q2,activity_group,Undefined,Non-Saudi,Male,5252.81425891182
+2026Q2,activity_group,Undefined,Non-Saudi,Female,0.0
+2026Q2,activity_group,Undefined,Non-Saudi,Total,5252.81425891182
+2026Q2,activity_group,Undefined,Total,Male,5436.188077246012
+2026Q2,activity_group,Undefined,Total,Female,1500.0
+2026Q2,activity_group,Undefined,Total,Total,4716.466552315609
+2026Q2,activity_group,Total,Saudi,Male,12103.500110376064
+2026Q2,activity_group,Total,Saudi,Female,9248.670068275485
+2026Q2,activity_group,Total,Saudi,Total,11424.24949168552
+2026Q2,activity_group,Total,Non-Saudi,Male,4249.4522356093
+2026Q2,activity_group,Total,Non-Saudi,Female,2395.292023478484
+2026Q2,activity_group,Total,Non-Saudi,Total,4090.397300581851
+2026Q2,activity_group,Total,Total,Male,5831.55650898474
+2026Q2,activity_group,Total,Total,Female,5522.670280229242
+2026Q2,activity_group,Total,Total,Total,5794.141585069618
+2026Q2,education,No schooling,Saudi,Male,5411.7742830712305
+2026Q2,education,No schooling,Saudi,Female,4167.287254524451
+2026Q2,education,No schooling,Saudi,Total,4801.918105481649
+2026Q2,education,No schooling,Non-Saudi,Male,2043.0564147874009
+2026Q2,education,No schooling,Non-Saudi,Female,1243.2989441341158
+2026Q2,education,No schooling,Non-Saudi,Total,1906.3528767457772
+2026Q2,education,No schooling,Total,Male,2068.1626840440463
+2026Q2,education,No schooling,Total,Female,1342.1719823180538
+2026Q2,education,No schooling,Total,Total,1941.27413729736
+2026Q2,education,Early childhood education,Saudi,Male,4363.68899917287
+2026Q2,education,Early childhood education,Saudi,Female,4283.346613545817
+2026Q2,education,Early childhood education,Saudi,Total,4344.610532954904
+2026Q2,education,Early childhood education,Non-Saudi,Male,1903.7675736006402
+2026Q2,education,Early childhood education,Non-Saudi,Female,1204.8001352150766
+2026Q2,education,Early childhood education,Non-Saudi,Total,1850.1618435294347
+2026Q2,education,Early childhood education,Total,Male,1944.8239943123774
+2026Q2,education,Early childhood education,Total,Female,1388.9845860479898
+2026Q2,education,Early childhood education,Total,Total,1900.3955303501798
+2026Q2,education,Primary education,Saudi,Male,5930.827048271206
+2026Q2,education,Primary education,Saudi,Female,4407.281357196122
+2026Q2,education,Primary education,Saudi,Total,5558.573791997668
+2026Q2,education,Primary education,Non-Saudi,Male,2108.319449800009
+2026Q2,education,Primary education,Non-Saudi,Female,1439.7880950893416
+2026Q2,education,Primary education,Non-Saudi,Total,2029.6095472558593
+2026Q2,education,Primary education,Total,Male,2189.1814697652403
+2026Q2,education,Primary education,Total,Female,1587.4437489332333
+2026Q2,education,Primary education,Total,Total,2116.4607199614
+2026Q2,education,Lower secondary education,Saudi,Male,7516.298127565836
+2026Q2,education,Lower secondary education,Saudi,Female,4730.171150451944
+2026Q2,education,Lower secondary education,Saudi,Total,7076.949775232569
+2026Q2,education,Lower secondary education,Non-Saudi,Male,2287.2778918113104
+2026Q2,education,Lower secondary education,Non-Saudi,Female,1432.0247084731234
+2026Q2,education,Lower secondary education,Non-Saudi,Total,2211.3170136457707
+2026Q2,education,Lower secondary education,Total,Male,2433.534708887958
+2026Q2,education,Lower secondary education,Total,Female,1604.7560769967674
+2026Q2,education,Lower secondary education,Total,Total,2358.202016200282
+2026Q2,education,Upper secondary education,Saudi,Male,9276.526582448018
+2026Q2,education,Upper secondary education,Saudi,Female,5109.840040812705
+2026Q2,education,Upper secondary education,Saudi,Total,8870.978039818481
+2026Q2,education,Upper secondary education,Non-Saudi,Male,2923.2227961737567
+2026Q2,education,Upper secondary education,Non-Saudi,Female,1762.8919942586135
+2026Q2,education,Upper secondary education,Non-Saudi,Total,2844.4928183084626
+2026Q2,education,Upper secondary education,Total,Male,4787.362694390691
+2026Q2,education,Upper secondary education,Total,Female,3037.586998759888
+2026Q2,education,Upper secondary education,Total,Total,4653.157005486353
+2026Q2,education,Post-secondary non-tertiary education,Saudi,Male,10810.468446601943
+2026Q2,education,Post-secondary non-tertiary education,Saudi,Female,7976.9797882579405
+2026Q2,education,Post-secondary non-tertiary education,Saudi,Total,10329.918583442744
+2026Q2,education,Post-secondary non-tertiary education,Non-Saudi,Male,5130.489708960617
+2026Q2,education,Post-secondary non-tertiary education,Non-Saudi,Female,4002.983899821109
+2026Q2,education,Post-secondary non-tertiary education,Non-Saudi,Total,5085.416246522637
+2026Q2,education,Post-secondary non-tertiary education,Total,Male,7775.665060039562
+2026Q2,education,Post-secondary non-tertiary education,Total,Female,7223.6092515345745
+2026Q2,education,Post-secondary non-tertiary education,Total,Total,7717.6804992555335
+2026Q2,education,Short-cycle tertiary education,Saudi,Male,10455.74313210203
+2026Q2,education,Short-cycle tertiary education,Saudi,Female,8086.960491460672
+2026Q2,education,Short-cycle tertiary education,Saudi,Total,10039.473027249951
+2026Q2,education,Short-cycle tertiary education,Non-Saudi,Male,5008.302789634098
+2026Q2,education,Short-cycle tertiary education,Non-Saudi,Female,5023.101606997559
+2026Q2,education,Short-cycle tertiary education,Non-Saudi,Total,5008.746719388331
+2026Q2,education,Short-cycle tertiary education,Total,Male,7871.957334948552
+2026Q2,education,Short-cycle tertiary education,Total,Female,7732.374409981755
+2026Q2,education,Short-cycle tertiary education,Total,Total,7856.2561364111825
+2026Q2,education,Bachelor’s or equivalent level,Saudi,Male,14328.224626310348
+2026Q2,education,Bachelor’s or equivalent level,Saudi,Female,9877.349615005325
+2026Q2,education,Bachelor’s or equivalent level,Saudi,Total,12767.493789429445
+2026Q2,education,Bachelor’s or equivalent level,Non-Saudi,Male,9677.395462347034
+2026Q2,education,Bachelor’s or equivalent level,Non-Saudi,Female,6939.046761766026
+2026Q2,education,Bachelor’s or equivalent level,Non-Saudi,Total,9543.220615810462
+2026Q2,education,Bachelor’s or equivalent level,Total,Male,11290.357862439794
+2026Q2,education,Bachelor’s or equivalent level,Total,Female,9429.776741654572
+2026Q2,education,Bachelor’s or equivalent level,Total,Total,10953.670409103066
+2026Q2,education,Master’s or equivalent level,Saudi,Male,22674.2314063393
+2026Q2,education,Master’s or equivalent level,Saudi,Female,13696.080399577539
+2026Q2,education,Master’s or equivalent level,Saudi,Total,20110.89859469918
+2026Q2,education,Master’s or equivalent level,Non-Saudi,Male,16963.72189955877
+2026Q2,education,Master’s or equivalent level,Non-Saudi,Female,11369.025386996904
+2026Q2,education,Master’s or equivalent level,Non-Saudi,Total,16504.923481942675
+2026Q2,education,Master’s or equivalent level,Total,Male,18826.001184202225
+2026Q2,education,Master’s or equivalent level,Total,Female,12960.765618650572
+2026Q2,education,Master’s or equivalent level,Total,Total,17887.410365100277
+2026Q2,education,Doctoral or equivalent level,Saudi,Male,32094.292313013862
+2026Q2,education,Doctoral or equivalent level,Saudi,Female,21027.146368641846
+2026Q2,education,Doctoral or equivalent level,Saudi,Total,28898.91809080414
+2026Q2,education,Doctoral or equivalent level,Non-Saudi,Male,20943.629280018027
+2026Q2,education,Doctoral or equivalent level,Non-Saudi,Female,17393.221029831642
+2026Q2,education,Doctoral or equivalent level,Non-Saudi,Total,20543.09729657685
+2026Q2,education,Doctoral or equivalent level,Total,Male,24511.442737953344
+2026Q2,education,Doctoral or equivalent level,Total,Female,19574.748789989375
+2026Q2,education,Doctoral or equivalent level,Total,Total,23633.34678350703
+2026Q2,education,Total,Saudi,Male,12103.500110376064
+2026Q2,education,Total,Saudi,Female,9248.670068275485
+2026Q2,education,Total,Saudi,Total,11424.24949168552
+2026Q2,education,Total,Non-Saudi,Male,4249.4522356093
+2026Q2,education,Total,Non-Saudi,Female,2395.292023478484
+2026Q2,education,Total,Non-Saudi,Total,4090.397300581851
+2026Q2,education,Total,Total,Male,5831.55650898474
+2026Q2,education,Total,Total,Female,5522.670280229242
+2026Q2,education,Total,Total,Total,5794.141585069618

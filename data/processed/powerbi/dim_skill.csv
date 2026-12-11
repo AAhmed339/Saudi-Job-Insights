@@ -1,0 +1,52 @@
+﻿skill,category
+AWS,Cloud
+Agile/Scrum,Project management
+Arabic,Language
+AutoCAD,Engineering tools
+Azure,Cloud
+C#/.NET,Programming
+CFA,Finance
+CI/CD & IaC,Cloud
+CPA/CMA/ACCA,Finance
+Computer Vision,AI
+Cybersecurity,Security
+Deep Learning,AI
+Docker/Kubernetes,Cloud
+ETL,Data engineering
+English,Language
+Excel,Office
+GCP,Cloud
+Generative AI,AI
+HSE,Quality
+Hadoop,Data engineering
+IFRS,Finance
+ISO standards,Quality
+Java,Programming
+JavaScript,Programming
+Jira,Project management
+Kafka/Airflow,Data engineering
+Linux,IT infrastructure
+Looker,Data & BI
+MS Project,Project management
+Machine Learning,AI
+Microsoft Dynamics,ERP
+NLP,AI
+Networking,IT infrastructure
+NoSQL,Data engineering
+Oracle,ERP
+PMP,Project management
+Power BI,Data & BI
+Primavera P6,Project management
+Python,Programming
+Qlik,Data & BI
+R,Programming
+Revit/BIM,Engineering tools
+SAP,ERP
+SCADA/PLC,Engineering tools
+SQL,Data & BI
+Salesforce,CRM
+Six Sigma/Lean,Quality
+Snowflake,Data engineering
+Spark,Data engineering
+Statistics,Data & BI
+Tableau,Data & BI

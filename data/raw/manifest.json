@@ -1,0 +1,242 @@
+{
+  "files": {
+    "register_2021Q1": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q1, 2021",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q1-2021?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2021Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/lm_2021_q1_tables_EN_%28_admin_records_%29_V2.xlsx_fixed_2466049/0e8ad67b-7552-0f04-ba54-c307b6ac41e5?t=1734052463898",
+      "sha256": "90aca8146a8e50b1209337aa86367f11a62b4611fae364cbe4a49354220b0bea",
+      "bytes": 562051,
+      "retrieved_utc": "2026-12-11T21:29:08+00:00"
+    },
+    "register_2021Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2021",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q2-2021?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2021Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/lm_2021_q2_tables_EN_%28_admin_records_%29V6.xlsx_fixed_2466025/fd9a61ab-3dbc-6b8a-9b2e-ef2bdb6e2371?t=1734052310320",
+      "sha256": "9ee80e0f14703ed17c8493ea3ac36aea0eaa4b5a2664a4014564404ee88c0eac",
+      "bytes": 207087,
+      "retrieved_utc": "2026-12-11T21:29:12+00:00"
+    },
+    "register_2021Q3": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q3, 2021",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q3-2021?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2021Q3",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/lm_2021_q3_tables_EN.xlsx_fixed_2466037/e90e9dd2-05ff-00c5-f063-eba0f7cc458d?t=1734052400368",
+      "sha256": "e05a53b07054312635f8672a292a26635da7262bb01358c6ce3c0d73105037cf",
+      "bytes": 274209,
+      "retrieved_utc": "2026-12-11T21:29:17+00:00"
+    },
+    "register_2021Q4": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q4, 2021",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q4-2021?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2021Q4",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/lm_2021_q4_tables_EN_0.xlsx_fixed_2465953/0d803c75-67c1-c05c-e545-8b762b58c33f?t=1734052243850",
+      "sha256": "69169341666f71356c38665be8b04837df2162493348b47ab043ff8409fe6e9b",
+      "bytes": 287482,
+      "retrieved_utc": "2026-12-11T21:29:21+00:00"
+    },
+    "register_2022Q1": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q1, 2022",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q1-2022?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2022Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/LMS_2022_Q1_EN_0.xlsx_fixed_2466097/fdb6df6f-e093-846a-ea69-8571ed98bd26?t=1734052619052",
+      "sha256": "3d3875775078814a0cf6384f7e8faaa968fb3ce5e5c117ee2c7c2acd104360d6",
+      "bytes": 319206,
+      "retrieved_utc": "2026-12-11T21:29:28+00:00"
+    },
+    "register_2022Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2022",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q2-2022?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2022Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/LMS_2022_Q2_EN_1.xlsx_fixed_2466073/6fb39376-46a4-6542-67c8-b093efa192ff?t=1734052539093",
+      "sha256": "a2c15d1cb12f803303b9b9cabf0a41d133642e6977bc49becbb506ad8c72442d",
+      "bytes": 340047,
+      "retrieved_utc": "2026-12-11T21:29:34+00:00"
+    },
+    "register_2022Q3": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q3, 2022",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q3-2022?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2022Q3",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/LMS_2022_Q3_EN_0.xlsx_fixed_2466085/e9ea9e52-e8cd-d344-1c26-61bff85a41cd?t=1734052586114",
+      "sha256": "8859ef7231f60c26d1ab9e2f366e7fe95390953d526909d4bde021db6f94fec0",
+      "bytes": 396200,
+      "retrieved_utc": "2026-12-11T21:29:40+00:00"
+    },
+    "register_2022Q4": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q4, 2022",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q4-2022?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2022Q4",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/LMS_2022_Q4_EN_1.xlsx_fixed_2466061/8a3dde4e-725b-ffa9-966b-9af4285a0405?t=1734052499723",
+      "sha256": "baaa755fc7fe87962054dcc79a48697870fac11bd0d24f70ab7aa82b4e7419dd",
+      "bytes": 398078,
+      "retrieved_utc": "2026-12-11T21:29:45+00:00"
+    },
+    "register_2023Q1": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q1, 2023",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B9%D8%A7%D9%85-2?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2023Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q1%2C_2023En_-_0.xlsx_fixed_2499351/c941f319-bf1a-bd21-9a84-bfd4344a55b1?t=1735232557059",
+      "sha256": "8c39525eb3b97e5241a3f1ca2e903a2d7a5d396458252ca9824bc4d12cde79d1",
+      "bytes": 311690,
+      "retrieved_utc": "2026-12-11T21:29:51+00:00"
+    },
+    "register_2023Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2023",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-4?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D2&p_l_back_url_title=Search",
+      "period": "2023Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2%2C_2023En_1.xlsx_fixed_2499375/31f87fe9-25f6-6daa-9204-2d2d9275083a?t=1735232747518",
+      "sha256": "06575eb940000a0bf38f270d9cbe66569976aea8a60038d6785c76a723213110",
+      "bytes": 326582,
+      "retrieved_utc": "2026-12-11T21:29:57+00:00"
+    },
+    "register_2023Q3": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q3, 2023",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B9%D8%A7-3?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2023Q3",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3%2C_2023En_0.xlsx_fixed_2499399/d0080084-e58c-e0e2-94b8-e13b19a1a25a?t=1735232954105",
+      "sha256": "e7f43a81d298876459e4742a18b529b8da101acfefa4f64c81f6775455f2fee7",
+      "bytes": 405303,
+      "retrieved_utc": "2026-12-11T21:30:04+00:00"
+    },
+    "register_2023Q4": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q4, 2023",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-3?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2023Q4",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2023_En_0_0.xlsx_fixed_2499411/ee1fb8ca-ea78-b07c-d480-c730143bee2b?t=1735233137922",
+      "sha256": "ad7b490493c35719016a51fcce6305a7fea1bfa3c3900a1c0aac2e66616ec8db",
+      "bytes": 328096,
+      "retrieved_utc": "2026-12-11T21:30:09+00:00"
+    },
+    "register_2024Q1": {
+      "kind": "register",
+      "title": "Register-Based Labour Market Statistics Q1/2024",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q1/2024?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D3&p_l_back_url_title=Search",
+      "period": "2024Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/Register-based_Labour_Market_Statistics-_Q1_2024_En_0.xlsx_fixed_2465941/a8c99460-ec91-afb2-e159-b8c99e069bc4?t=1734052190943",
+      "sha256": "98f7a9a8b43056bdd8a072dba72ef67d43b0e46f48506ff5a9ae6186e6f9eb42",
+      "bytes": 327736,
+      "retrieved_utc": "2026-12-11T21:30:14+00:00"
+    },
+    "register_2024Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2024",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-1?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-%26start%3D3&p_l_back_url_title=Search",
+      "period": "2024Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/Register-based_Labour_Market_Statistics-_Q2_2024_En.xlsx_fixed_2466157/7cf3f76d-efff-2b47-d399-6d2819cf9bfd?t=1734052788410",
+      "sha256": "b77cf578e277c0ce62bc03d5c404acd7b057ab3f119fc5c5bc308dbc4de5ff8e",
+      "bytes": 315353,
+      "retrieved_utc": "2026-12-11T21:30:21+00:00"
+    },
+    "register_2024Q3": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q3, 2024",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B9%D8%A7-4?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2024Q3",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2024_EN-v3-F.xlsx_fixed_2503821/be7b747e-0ad8-28bd-8f29-c1574c979175?t=1735827752463",
+      "sha256": "76e7c7988e21cd593c93445ceaad49581d9c09d5e3daaa2cf8203e2a06317852",
+      "bytes": 331433,
+      "retrieved_utc": "2026-12-11T21:30:26+00:00"
+    },
+    "register_2024Q4": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q4, 2024",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-4?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2024Q4",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2024_EN.xlsx_fixed_2713509/299b26e4-2576-fa7d-fd4d-7b41b63e4b92?t=1743062585735",
+      "sha256": "6b0609aa77ab2614dbe7d54a078895fb07fa4a1a06affe3a1e4128aa8b4476b0",
+      "bytes": 329878,
+      "retrieved_utc": "2026-12-11T21:30:31+00:00"
+    },
+    "register_2025Q1": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q1, 2025",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%84%D8%B9%D8%A7%D9%85-20?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2025Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q1_2025_EN_%281%29.xlsx_fixed_3313030/a6e354c1-4b81-8bb8-788a-0fd4e3ca22b1?t=1751144483051",
+      "sha256": "ad36343a60af0b084c6bd0895b5e93f53b7d00ab68c783d7e6d60b98dc287bbd",
+      "bytes": 286630,
+      "retrieved_utc": "2026-12-11T21:30:37+00:00"
+    },
+    "register_2025Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2025",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-5?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2025Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_EN.xlsx_fixed_3821168/f63fccb6-a070-c1e4-644f-83c51e07d292?t=1759218921489",
+      "sha256": "dd70ac2ffcbef0a6c9253199d326e74c88bf5f4677088e8d690d749c2f4e479c",
+      "bytes": 283231,
+      "retrieved_utc": "2026-12-11T21:30:42+00:00"
+    },
+    "register_2025Q3": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q3, 2025",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q3-2025?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2025Q3",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435259/Register-based_Labour_Market_Statistics-_Q3_2025_EN.xlsx_fixed_10269561/2da15b45-fbd4-83cc-96f8-aecd28c84ecd?t=1766986453592",
+      "sha256": "999fe5038fd69d4a60f27de55a4e619f5f0b0224180c61f2b935c6bfa1ed698c",
+      "bytes": 266061,
+      "retrieved_utc": "2026-12-11T21:30:47+00:00"
+    },
+    "register_2025Q4": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q4, 2025",
+      "url": "https://www.stats.gov.sa/en/w/%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-5?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2025Q4",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_EN.xlsx_fixed_13014505/58dad508-3c52-1a93-cbf2-cf4eb26b01db?t=1774932519168",
+      "sha256": "03536634ba4b88853d5c6cae9a1affa17a55af8f74775b1841fe209b9f3c7f3d",
+      "bytes": 291224,
+      "retrieved_utc": "2026-12-11T21:30:53+00:00"
+    },
+    "register_2026Q1": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q1, 2026",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q1-2026?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2026Q1",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+EN+%281%29.xlsx/dbf31cd0-2a92-cdcb-7e4e-d43991193fa6?t=1782807287661",
+      "sha256": "7c61c46f7dc84bdddfd23bf94ab45a37bdc2837881271999b5bd03c68626f58f",
+      "bytes": 263572,
+      "retrieved_utc": "2026-12-11T21:30:59+00:00"
+    },
+    "register_2026Q2": {
+      "kind": "register",
+      "title": "Register-based Labour Market Statistics- Q2, 2026",
+      "url": "https://www.stats.gov.sa/en/w/register-based-labour-market-statistics-q2-2026?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Register-based%2520Labour%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2026Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q2+2026+EN.xlsx/fbbb6b2c-5d38-ae17-3cab-a54c3df75356?t=1790745619070",
+      "sha256": "11445641850f26fd01a9ba7e2e03f4f028d8daafd7f78204b2037f508747ee81",
+      "bytes": 281217,
+      "retrieved_utc": "2026-12-11T21:31:03+00:00"
+    },
+    "lfs_2026Q2": {
+      "kind": "lfs",
+      "title": "Labor Market Statistics- Q2 of 2026",
+      "url": "https://www.stats.gov.sa/en/w/labor-market-statistics-q2-of-2026?p_l_back_url=%2Fen%2Fsearch%3Fq%3D%2522Labor%2520Market%2520Statistics%2522%26sort%3DcreateDate-&p_l_back_url_title=Search",
+      "period": "2026Q2",
+      "file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q2+2026+EN+%282%29.xlsx/1eb7c5ce-46c1-c8b3-b8e6-9538d3e76422?t=1790766266916",
+      "sha256": "6a6aca172e52cdcbac6f2c0708ed5c83b8d1840196b9a89dd379e269673b17c7",
+      "bytes": 452578,
+      "retrieved_utc": "2026-12-11T21:31:08+00:00"
+    }
+  },
+  "postings": {
+    "postings_bbdbf99e.csv": {
+      "url": "https://huggingface.co/datasets/rowharbor/gulf-jobs-dubai-uae-saudi/resolve/bbdbf99e4ef1db3e64b31b28e28f900bafdf7e97/gulf-jobs-sample.csv",
+      "sha256": "22847f6018228b205242636dd8bce01dbf187cd4e3f4b020f610d558f0012fd6",
+      "licence": "CC BY 4.0",
+      "retrieved_utc": "2026-12-11T21:31:08+00:00"
+    }
+  }
+}

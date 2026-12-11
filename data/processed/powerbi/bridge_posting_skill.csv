@@ -1,0 +1,422 @@
+﻿posting_id,skill
+2,Six Sigma/Lean
+5,Power BI
+5,Excel
+5,SAP
+5,Oracle
+5,Primavera P6
+15,Excel
+16,Excel
+18,Revit/BIM
+28,Oracle
+39,Excel
+39,SAP
+39,Oracle
+44,AutoCAD
+56,Excel
+66,Salesforce
+69,Java
+69,Oracle
+71,Excel
+75,Oracle
+75,IFRS
+75,CPA/CMA/ACCA
+75,PMP
+83,Cybersecurity
+84,Excel
+86,Revit/BIM
+93,Excel
+100,SAP
+100,HSE
+114,Excel
+114,IFRS
+114,CPA/CMA/ACCA
+124,Excel
+124,SAP
+131,Excel
+136,Excel
+137,Excel
+139,Salesforce
+145,AWS
+145,Azure
+145,GCP
+145,Linux
+146,Azure
+146,CI/CD & IaC
+149,Excel
+154,Python
+154,JavaScript
+154,C#/.NET
+154,Azure
+154,Docker/Kubernetes
+154,CI/CD & IaC
+154,Machine Learning
+154,Generative AI
+157,Qlik
+157,Excel
+160,Python
+160,Azure
+160,CI/CD & IaC
+160,Spark
+160,Power BI
+160,Machine Learning
+160,NLP
+160,Generative AI
+160,Deep Learning
+161,SQL
+161,Python
+161,Java
+161,Spark
+161,Kafka/Airflow
+161,ETL
+163,AutoCAD
+167,Excel
+167,SAP
+167,Oracle
+170,SQL
+170,Python
+170,Power BI
+170,SAP
+174,Generative AI
+177,Machine Learning
+180,Excel
+180,Primavera P6
+189,AWS
+191,Salesforce
+193,Excel
+194,Spark
+194,Snowflake
+194,Power BI
+195,Revit/BIM
+197,AutoCAD
+205,Linux
+205,Jira
+205,AutoCAD
+210,Excel
+213,AWS
+213,GCP
+214,Machine Learning
+218,Excel
+218,IFRS
+218,CPA/CMA/ACCA
+220,SQL
+220,AWS
+220,Azure
+220,PMP
+223,Python
+223,Excel
+223,Jira
+223,AutoCAD
+230,Machine Learning
+235,Machine Learning
+239,PMP
+241,Excel
+243,Excel
+243,SAP
+243,Primavera P6
+243,PMP
+250,Excel
+253,PMP
+257,Excel
+258,Salesforce
+263,Power BI
+263,Excel
+269,Java
+276,SQL
+276,Python
+276,Power BI
+276,Tableau
+276,Excel
+277,Excel
+277,Oracle
+280,HSE
+281,AutoCAD
+282,Linux
+288,Machine Learning
+291,AutoCAD
+291,Revit/BIM
+292,SAP
+292,Primavera P6
+294,Python
+294,Docker/Kubernetes
+294,CI/CD & IaC
+294,Linux
+299,Excel
+306,Python
+306,Java
+306,Docker/Kubernetes
+306,Linux
+311,Tableau
+311,Qlik
+311,Excel
+313,CFA
+314,AutoCAD
+316,Linux
+319,Machine Learning
+320,Salesforce
+325,CFA
+326,Revit/BIM
+326,PMP
+330,Excel
+332,AutoCAD
+332,Revit/BIM
+338,Power BI
+338,Excel
+339,AWS
+339,GCP
+339,CI/CD & IaC
+339,Jira
+341,Salesforce
+342,AutoCAD
+347,SQL
+347,Java
+347,JavaScript
+347,NoSQL
+348,Docker/Kubernetes
+348,Linux
+349,JavaScript
+349,ETL
+349,Salesforce
+349,Agile/Scrum
+350,Salesforce
+351,Excel
+352,Excel
+352,SAP
+352,Oracle
+355,SQL
+355,Java
+355,JavaScript
+355,AWS
+355,Kafka/Airflow
+355,Oracle
+357,JavaScript
+357,Agile/Scrum
+358,Power BI
+358,Excel
+362,CPA/CMA/ACCA
+367,Python
+367,Linux
+367,SQL
+367,NoSQL
+367,Oracle
+370,Excel
+372,Excel
+383,HSE
+386,Power BI
+386,Excel
+386,SAP
+387,Excel
+390,Excel
+391,PMP
+393,Excel
+394,Snowflake
+395,SAP
+395,Primavera P6
+395,PMP
+398,HSE
+401,Excel
+402,Excel
+410,Jira
+416,HSE
+419,Excel
+420,Agile/Scrum
+421,Excel
+433,Excel
+435,Excel
+436,PMP
+437,PMP
+439,Excel
+439,SAP
+443,Python
+443,Power BI
+446,PMP
+452,Excel
+454,Excel
+455,AWS
+455,Azure
+455,GCP
+455,PMP
+463,Python
+466,AutoCAD
+468,Excel
+469,Java
+471,SQL
+471,Excel
+478,SQL
+478,C#/.NET
+478,JavaScript
+480,Excel
+483,Excel
+484,Networking
+488,Excel
+491,Agile/Scrum
+496,Salesforce
+501,AWS
+504,AWS
+504,Azure
+504,Docker/Kubernetes
+504,CI/CD & IaC
+509,SQL
+509,Python
+509,AWS
+509,Azure
+509,GCP
+509,Linux
+509,Spark
+509,Kafka/Airflow
+509,ETL
+510,Excel
+510,Salesforce
+511,Excel
+512,Python
+512,Java
+512,JavaScript
+512,Tableau
+512,Generative AI
+512,Agile/Scrum
+513,Excel
+513,Cybersecurity
+515,Salesforce
+515,Revit/BIM
+523,AutoCAD
+523,Revit/BIM
+526,Excel
+526,SAP
+526,IFRS
+526,CPA/CMA/ACCA
+527,Excel
+528,Six Sigma/Lean
+533,Excel
+534,SQL
+534,Tableau
+534,Excel
+534,SAP
+535,SAP
+538,AWS
+538,GCP
+538,Docker/Kubernetes
+538,CI/CD & IaC
+538,Kafka/Airflow
+539,SQL
+539,Power BI
+539,ETL
+539,SAP
+542,Excel
+543,Excel
+548,SQL
+548,Python
+548,Excel
+548,CFA
+549,HSE
+555,SAP
+557,SAP
+563,Excel
+564,CFA
+566,AWS
+566,Azure
+569,Six Sigma/Lean
+570,SAP
+571,SAP
+571,Primavera P6
+571,PMP
+572,Excel
+572,SAP
+586,SQL
+586,Python
+586,Azure
+586,ETL
+588,Excel
+589,Excel
+589,SAP
+591,Excel
+591,SAP
+591,Oracle
+592,SCADA/PLC
+594,Excel
+597,Excel
+601,Excel
+606,Machine Learning
+606,CFA
+609,Excel
+609,SAP
+610,SQL
+610,Python
+610,Azure
+610,Spark
+610,Power BI
+610,Tableau
+610,Excel
+610,Machine Learning
+610,NLP
+610,Generative AI
+611,Excel
+611,SAP
+618,Azure
+618,Jira
+618,PMP
+623,SQL
+623,Power BI
+623,Tableau
+624,CFA
+627,Excel
+628,Excel
+628,SAP
+629,Salesforce
+631,CPA/CMA/ACCA
+639,AutoCAD
+640,Excel
+653,Excel
+654,Excel
+654,SAP
+654,Primavera P6
+654,PMP
+658,Excel
+658,AutoCAD
+660,Primavera P6
+662,Primavera P6
+665,Excel
+665,AutoCAD
+666,Networking
+667,Revit/BIM
+671,Revit/BIM
+671,PMP
+678,Excel
+686,Machine Learning
+686,NLP
+686,PMP
+691,SAP
+693,Excel
+695,PMP
+701,SAP
+703,Excel
+707,Excel
+712,SAP
+712,Oracle
+713,Excel
+713,Salesforce
+722,Excel
+729,Six Sigma/Lean
+732,Excel
+732,AutoCAD
+732,Revit/BIM
+733,Linux
+733,Machine Learning
+736,Excel
+738,Python
+738,Java
+738,GCP
+738,Docker/Kubernetes
+738,SQL
+738,NoSQL
+738,Agile/Scrum
+746,Excel
+750,Excel
+751,CI/CD & IaC
+758,AutoCAD
+759,Excel
+765,JavaScript
+765,Excel
+768,PMP
+773,Excel
+773,AutoCAD
+773,Revit/BIM

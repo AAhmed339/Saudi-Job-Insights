@@ -1,0 +1,16 @@
+[project]
+name = "saudijobs"
+version = "1.0.0"
+description = "Saudi labour-market BI from official GASTAT statistics"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 150
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E702", "B023", "E501", "B905", "B008"]  # long bilingual strings and regex rule tables are kept on one line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

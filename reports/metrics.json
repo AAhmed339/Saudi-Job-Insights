@@ -1,0 +1,595 @@
+{
+  "data_quality": {
+    "validation_failures": [],
+    "repairs": [
+      "register_2026Q2.xlsx: row label '2024 Q2' out of sequence, read as 2025Q2",
+      "insured series: 2026Q1 missing from time-series sheet, filled from region-table total"
+    ],
+    "rows": {
+      "fact_insured_region": 2772,
+      "fact_insured_occupation": 2178,
+      "fact_insured_activity": 4553,
+      "fact_new_region": 2016,
+      "fact_new_occupation": 2079,
+      "fact_region_activity": 6105,
+      "fact_region_occupation": 3066,
+      "fact_insured_series": 342,
+      "fact_unemployment_series": 198,
+      "fact_lfs_region": 252,
+      "fact_wage": 144,
+      "fact_posting": 775,
+      "bridge_posting_skill": 421,
+      "dim_skill": 51,
+      "dim_period": 38,
+      "dim_region": 13,
+      "dim_occupation": 10,
+      "dim_activity": 22
+    },
+    "periods_register": [
+      "2021Q1",
+      "2021Q2",
+      "2021Q3",
+      "2021Q4",
+      "2022Q1",
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q1",
+      "2026Q2"
+    ]
+  },
+  "kpis": {
+    "period": "2026Q2",
+    "workers": 13987636,
+    "saudi_workers": 3167168,
+    "saudization_pct": 22.64,
+    "female_share_of_saudi_workers_pct": 40.56,
+    "workers_yoy_pct": 8.67,
+    "saudi_workers_yoy_pct": 7.04,
+    "saudi_unemployment_pct": 6.48,
+    "saudi_female_unemployment_pct": 9.56,
+    "saudi_male_unemployment_pct": 4.84,
+    "saudi_unemployment_change_pp_since_2021Q1": -5.68,
+    "new_participants": 487339,
+    "new_participants_period": "2026Q2",
+    "saudi_share_of_new_participants_pct": 33.63,
+    "hiring_rate_pct": 3.48,
+    "ict_sector_workers": 182917,
+    "ict_sector_yoy_pct": 47.09,
+    "ict_sector_saudization_pct": 58.52,
+    "professionals": 1975497,
+    "professionals_saudization_pct": 55.1,
+    "avg_wage_saudi_sar": 11424,
+    "avg_wage_non_saudi_sar": 4090,
+    "avg_wage_ratio_saudi_to_non_saudi": 2.79,
+    "regional_concentration_hhi": 3265
+  },
+  "trends": {
+    "saudization_pct": {
+      "n": 38,
+      "start": "2017Q1",
+      "end": "2026Q2",
+      "kendall_tau": 0.326,
+      "p_value": 0.00399,
+      "theil_sen_slope_per_quarter": 0.1118,
+      "slope_ci95": [
+        0.03,
+        0.2036
+      ]
+    },
+    "female_share_of_saudi_workers_pct": {
+      "n": 38,
+      "start": "2017Q1",
+      "end": "2026Q2",
+      "kendall_tau": 0.962,
+      "p_value": 1.91e-17,
+      "theil_sen_slope_per_quarter": 0.355,
+      "slope_ci95": [
+        0.3221,
+        0.3825
+      ]
+    },
+    "saudi_unemployment_pct": {
+      "n": 22,
+      "start": "2021Q1",
+      "end": "2026Q2",
+      "kendall_tau": -0.818,
+      "p_value": 5.69e-10,
+      "theil_sen_slope_per_quarter": -0.2764,
+      "slope_ci95": [
+        -0.3385,
+        -0.2159
+      ]
+    },
+    "saudi_female_unemployment_pct": {
+      "n": 22,
+      "start": "2021Q1",
+      "end": "2026Q2",
+      "kendall_tau": -0.835,
+      "p_value": 1.51e-10,
+      "theil_sen_slope_per_quarter": -0.6812,
+      "slope_ci95": [
+        -0.7689,
+        -0.5717
+      ]
+    }
+  },
+  "regional": {
+    "n_regions": 13,
+    "spearman_unemployment_vs_hiring_rate": {
+      "rho": -0.286,
+      "p_value": 0.344,
+      "bootstrap_ci95": [
+        -0.874,
+        0.472
+      ]
+    },
+    "spearman_unemployment_vs_saudization": {
+      "rho": -0.231,
+      "p_value": 0.448
+    },
+    "note": "13 regions only: wide intervals, descriptive association, not causal."
+  },
+  "wages_latest": [
+    {
+      "breakdown": "activity_group",
+      "member": "Agriculture",
+      "Non-Saudi": 2147.1,
+      "Saudi": 8396.63,
+      "Total": 2340.8,
+      "saudi_to_non_saudi_ratio": 3.91,
+      "saudi_female_to_male_ratio": 0.49
+    },
+    {
+      "breakdown": "activity_group",
+      "member": "Industry",
+      "Non-Saudi": 5085.02,
+      "Saudi": 10679.02,
+      "Total": 5797.03,
+      "saudi_to_non_saudi_ratio": 2.1,
+      "saudi_female_to_male_ratio": 0.52
+    },
+    {
+      "breakdown": "activity_group",
+      "member": "Services",
+      "Non-Saudi": 3777.09,
+      "Saudi": 11540.92,
+      "Total": 5859.87,
+      "saudi_to_non_saudi_ratio": 3.06,
+      "saudi_female_to_male_ratio": 0.79
+    },
+    {
+      "breakdown": "activity_group",
+      "member": "Total",
+      "Non-Saudi": 4090.4,
+      "Saudi": 11424.25,
+      "Total": 5794.14,
+      "saudi_to_non_saudi_ratio": 2.79,
+      "saudi_female_to_male_ratio": 0.76
+    },
+    {
+      "breakdown": "activity_group",
+      "member": "Undefined",
+      "Non-Saudi": 5252.81,
+      "Saudi": 3256.07,
+      "Total": 4716.47,
+      "saudi_to_non_saudi_ratio": 0.62,
+      "saudi_female_to_male_ratio": 0.21
+    },
+    {
+      "breakdown": "education",
+      "member": "Bachelor’s or equivalent level",
+      "Non-Saudi": 9543.22,
+      "Saudi": 12767.49,
+      "Total": 10953.67,
+      "saudi_to_non_saudi_ratio": 1.34,
+      "saudi_female_to_male_ratio": 0.69
+    },
+    {
+      "breakdown": "education",
+      "member": "Doctoral or equivalent level",
+      "Non-Saudi": 20543.1,
+      "Saudi": 28898.92,
+      "Total": 23633.35,
+      "saudi_to_non_saudi_ratio": 1.41,
+      "saudi_female_to_male_ratio": 0.66
+    },
+    {
+      "breakdown": "education",
+      "member": "Early childhood education",
+      "Non-Saudi": 1850.16,
+      "Saudi": 4344.61,
+      "Total": 1900.4,
+      "saudi_to_non_saudi_ratio": 2.35,
+      "saudi_female_to_male_ratio": 0.98
+    },
+    {
+      "breakdown": "education",
+      "member": "Lower secondary education",
+      "Non-Saudi": 2211.32,
+      "Saudi": 7076.95,
+      "Total": 2358.2,
+      "saudi_to_non_saudi_ratio": 3.2,
+      "saudi_female_to_male_ratio": 0.63
+    },
+    {
+      "breakdown": "education",
+      "member": "Master’s or equivalent level",
+      "Non-Saudi": 16504.92,
+      "Saudi": 20110.9,
+      "Total": 17887.41,
+      "saudi_to_non_saudi_ratio": 1.22,
+      "saudi_female_to_male_ratio": 0.6
+    },
+    {
+      "breakdown": "education",
+      "member": "No schooling",
+      "Non-Saudi": 1906.35,
+      "Saudi": 4801.92,
+      "Total": 1941.27,
+      "saudi_to_non_saudi_ratio": 2.52,
+      "saudi_female_to_male_ratio": 0.77
+    },
+    {
+      "breakdown": "education",
+      "member": "Post-secondary non-tertiary education",
+      "Non-Saudi": 5085.42,
+      "Saudi": 10329.92,
+      "Total": 7717.68,
+      "saudi_to_non_saudi_ratio": 2.03,
+      "saudi_female_to_male_ratio": 0.74
+    },
+    {
+      "breakdown": "education",
+      "member": "Primary education",
+      "Non-Saudi": 2029.61,
+      "Saudi": 5558.57,
+      "Total": 2116.46,
+      "saudi_to_non_saudi_ratio": 2.74,
+      "saudi_female_to_male_ratio": 0.74
+    },
+    {
+      "breakdown": "education",
+      "member": "Short-cycle tertiary education",
+      "Non-Saudi": 5008.75,
+      "Saudi": 10039.47,
+      "Total": 7856.26,
+      "saudi_to_non_saudi_ratio": 2.0,
+      "saudi_female_to_male_ratio": 0.77
+    },
+    {
+      "breakdown": "education",
+      "member": "Total",
+      "Non-Saudi": 4090.4,
+      "Saudi": 11424.25,
+      "Total": 5794.14,
+      "saudi_to_non_saudi_ratio": 2.79,
+      "saudi_female_to_male_ratio": 0.76
+    },
+    {
+      "breakdown": "education",
+      "member": "Upper secondary education",
+      "Non-Saudi": 2844.49,
+      "Saudi": 8870.98,
+      "Total": 4653.16,
+      "saudi_to_non_saudi_ratio": 3.12,
+      "saudi_female_to_male_ratio": 0.55
+    }
+  ],
+  "postings": {
+    "n_total": 775,
+    "n_saudi": 210,
+    "n_uae": 419,
+    "date_range": [
+      "2026-11-30",
+      "2026-12-06"
+    ],
+    "countries": {
+      "United Arab Emirates": 419,
+      "Saudi Arabia": 210,
+      "Qatar": 92,
+      "Kuwait": 26,
+      "Oman": 14,
+      "Bahrain": 14
+    },
+    "saudi_data_ai_bi_share": {
+      "k": 1,
+      "n": 210,
+      "p": 0.0048,
+      "wilson_ci95": [
+        0.0008,
+        0.0265
+      ]
+    },
+    "nationals_only_share": {
+      "saudi": {
+        "k": 23,
+        "n": 210,
+        "p": 0.1095,
+        "ci95": [
+          0.0741,
+          0.159
+        ]
+      },
+      "uae": {
+        "k": 35,
+        "n": 419,
+        "p": 0.0835,
+        "ci95": [
+          0.0607,
+          0.114
+        ]
+      },
+      "cohens_h": 0.088
+    },
+    "role_mix_saudi_vs_uae": {
+      "chi2": 52.22,
+      "dof": 13,
+      "p_value": 1.23e-06,
+      "cramers_v": 0.288,
+      "min_expected": 5.0
+    },
+    "field_completeness_saudi": {
+      "skills_field": 0.224,
+      "experience_min": 0.581,
+      "salary": 0.0,
+      "region_mapped": 0.771
+    },
+    "pct_without_salary": {
+      "value": 100.0,
+      "note": "The source schema has no salary field; disclosure cannot be measured from this sample. Official LFS wages are used instead."
+    },
+    "saudi_experience_min_years": {
+      "n": 122,
+      "median": 5.0,
+      "iqr": [
+        2.0,
+        8.0
+      ]
+    }
+  },
+  "role_classifier": {
+    "dev_set_v2_after_error_analysis": {
+      "n": 100,
+      "accuracy": 0.92,
+      "macro_f1": 0.84,
+      "majority_baseline_accuracy": 0.26
+    },
+    "blind_test_v2": {
+      "n": 80,
+      "accuracy": 0.713,
+      "macro_f1": 0.683,
+      "majority_baseline_accuracy": 0.15
+    },
+    "dev_set_v1_initial_rules": {
+      "n": 100,
+      "accuracy": 0.68,
+      "macro_f1": 0.588
+    },
+    "test_errors": [
+      {
+        "title": "MWR Fitness Specialist",
+        "label": "Hospitality & Food Service",
+        "pred": "Other"
+      },
+      {
+        "title": "Head of New Business, MENA",
+        "label": "Sales & Business Development",
+        "pred": "Management"
+      },
+      {
+        "title": "Admin Assistant - Aldanah Charter School - UAE National - Immediate Start",
+        "label": "Customer Service & Admin",
+        "pred": "Education & Training"
+      },
+      {
+        "title": "Head of Data Protection",
+        "label": "Legal & Compliance",
+        "pred": "Data & BI"
+      },
+      {
+        "title": "DPD - Foreman",
+        "label": "Skilled Trades & Production",
+        "pred": "Other"
+      },
+      {
+        "title": "3PL Transportation FMT Central, Coordinator",
+        "label": "Operations & Supply Chain",
+        "pred": "Customer Service & Admin"
+      },
+      {
+        "title": "Saudi Only - Laundry Supervisor",
+        "label": "Hospitality & Food Service",
+        "pred": "Other"
+      },
+      {
+        "title": "Sand Blaster",
+        "label": "Skilled Trades & Production",
+        "pred": "Other"
+      },
+      {
+        "title": "Vice President - Collections Strategy",
+        "label": "Finance & Accounting",
+        "pred": "Other"
+      },
+      {
+        "title": "SEO/AEO Specialist",
+        "label": "Marketing & Communications",
+        "pred": "Other"
+      },
+      {
+        "title": "Fleet Project Superintendent",
+        "label": "Operations & Supply Chain",
+        "pred": "Engineering"
+      },
+      {
+        "title": "Country Leader - Kuwait",
+        "label": "Management",
+        "pred": "Other"
+      },
+      {
+        "title": "Head of Certification Unit",
+        "label": "Other",
+        "pred": "Management"
+      },
+      {
+        "title": "MEA Core Payments Product Manager, Vice President",
+        "label": "Other",
+        "pred": "Management"
+      },
+      {
+        "title": "Quantity Surveyor_Finance_Territory Office - Doha.Finance and Accounts.Qatar_Territory Office Doha - Qatar_Office",
+        "label": "Engineering",
+        "pred": "Finance & Accounting"
+      },
+      {
+        "title": "Iron Technician III",
+        "label": "Skilled Trades & Production",
+        "pred": "Engineering"
+      },
+      {
+        "title": "VP - Hotel Asset Management KSA",
+        "label": "Finance & Accounting",
+        "pred": "Other"
+      },
+      {
+        "title": "Security Assistant Manager",
+        "label": "Skilled Trades & Production",
+        "pred": "Customer Service & Admin"
+      },
+      {
+        "title": "TESTING & COMMISSION MANAGER",
+        "label": "Engineering",
+        "pred": "Hospitality & Food Service"
+      },
+      {
+        "title": "Assistant Food & Beverage Manager",
+        "label": "Hospitality & Food Service",
+        "pred": "Customer Service & Admin"
+      },
+      {
+        "title": "Labourer",
+        "label": "Skilled Trades & Production",
+        "pred": "Other"
+      },
+      {
+        "title": "CRM Sales & Campaigns Officer - UAE Nationals Only",
+        "label": "Marketing & Communications",
+        "pred": "Sales & Business Development"
+      },
+      {
+        "title": "Tech GRC Analyst (UAE Nationals Only)",
+        "label": "Legal & Compliance",
+        "pred": "Other"
+      }
+    ]
+  },
+  "forecast": {
+    "series": "Saudi workers in register (insured series)",
+    "n_obs": 38,
+    "first": "2017Q1",
+    "last": "2026Q2",
+    "backtest": "rolling origin from observation 21, horizons 1-4",
+    "n_backtest_forecasts": 65,
+    "mape_by_model": {
+      "drift": 1.708,
+      "holt": 1.937,
+      "naive": 4.211,
+      "trend_season_16q": 4.229,
+      "seasonal_naive": 7.332
+    },
+    "mape_by_model_h": {
+      "drift": {
+        "1": 1.02,
+        "2": 1.57,
+        "3": 2.01,
+        "4": 2.33
+      },
+      "holt": {
+        "1": 1.01,
+        "2": 1.6,
+        "3": 2.25,
+        "4": 3.03
+      },
+      "naive": {
+        "1": 1.9,
+        "2": 3.55,
+        "3": 5.14,
+        "4": 6.59
+      },
+      "seasonal_naive": {
+        "1": 7.92,
+        "2": 7.6,
+        "3": 7.11,
+        "4": 6.59
+      },
+      "trend_season_16q": {
+        "1": 3.58,
+        "2": 4.07,
+        "3": 4.52,
+        "4": 4.83
+      }
+    },
+    "best_model": "drift",
+    "interval": "empirical 10th-90th percentile of backtest percentage errors at each horizon",
+    "caveat": "2023 methodology change (subscriptions -> subscribers) and policy shocks are not modelled.",
+    "values": [
+      {
+        "period": "2026Q3",
+        "forecast": 3202497.0,
+        "lower_80": 3192668.0,
+        "upper_80": 3258260.0
+      },
+      {
+        "period": "2026Q4",
+        "forecast": 3237825.0,
+        "lower_80": 3227722.0,
+        "upper_80": 3347337.0
+      },
+      {
+        "period": "2027Q1",
+        "forecast": 3273154.0,
+        "lower_80": 3275444.0,
+        "upper_80": 3412798.0
+      },
+      {
+        "period": "2027Q2",
+        "forecast": 3308482.0,
+        "lower_80": 3327392.0,
+        "upper_80": 3453233.0
+      }
+    ]
+  },
+  "exports": [
+    "fact_insured_region",
+    "fact_insured_occupation",
+    "fact_insured_activity",
+    "fact_new_region",
+    "fact_new_occupation",
+    "fact_region_activity",
+    "fact_region_occupation",
+    "fact_insured_series",
+    "fact_unemployment_series",
+    "fact_lfs_region",
+    "fact_wage",
+    "fact_posting",
+    "bridge_posting_skill",
+    "dim_skill",
+    "dim_period",
+    "dim_region",
+    "dim_occupation",
+    "dim_activity"
+  ]
+}

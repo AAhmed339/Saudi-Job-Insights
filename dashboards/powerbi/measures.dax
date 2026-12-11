@@ -1,0 +1,121 @@
+// Saudi-Job-Insights: DAX measures for the Power BI model built from data/processed/powerbi/*.csv
+// Table names match the CSV file names. Relationships: see README.md in this folder.
+
+// ---------- Register (stock) ----------
+Workers :=
+CALCULATE ( SUM ( fact_insured_region[value] ), fact_insured_region[nationality] = "Total", fact_insured_region[sex] = "Total" )
+
+Saudi Workers :=
+CALCULATE ( SUM ( fact_insured_region[value] ), fact_insured_region[nationality] = "Saudi", fact_insured_region[sex] = "Total" )
+
+Female Workers :=
+CALCULATE ( SUM ( fact_insured_region[value] ), fact_insured_region[nationality] = "Total", fact_insured_region[sex] = "Female" )
+
+Saudization % := DIVIDE ( [Saudi Workers], [Workers] )
+
+Female Share % := DIVIDE ( [Female Workers], [Workers] )
+
+// Latest quarter in the current filter context (cards ignore the slicer when nothing is selected)
+Latest Period Index := CALCULATE ( MAX ( dim_period[period_index] ), fact_insured_region )
+
+Workers (Latest) :=
+VAR p = [Latest Period Index]
+RETURN CALCULATE ( [Workers], dim_period[period_index] = p )
+
+Workers PY :=
+VAR p = MAX ( dim_period[period_index] )
+RETURN CALCULATE ( [Workers], REMOVEFILTERS ( dim_period ), dim_period[period_index] = p - 4 )
+
+Workers YoY % := DIVIDE ( [Workers] - [Workers PY], [Workers PY] )
+
+Saudi Workers PY :=
+VAR p = MAX ( dim_period[period_index] )
+RETURN CALCULATE ( [Saudi Workers], REMOVEFILTERS ( dim_period ), dim_period[period_index] = p - 4 )
+
+Saudi Workers YoY % := DIVIDE ( [Saudi Workers] - [Saudi Workers PY], [Saudi Workers PY] )
+
+Saudization Change pp :=
+VAR p = MAX ( dim_period[period_index] )
+VAR prev = CALCULATE ( [Saudization %], REMOVEFILTERS ( dim_period ), dim_period[period_index] = p - 4 )
+RETURN ( [Saudization %] - prev ) * 100
+
+Region Share of National % :=
+DIVIDE ( [Workers], CALCULATE ( [Workers], REMOVEFILTERS ( dim_region ) ) )
+
+Region Rank by Workers :=
+RANKX ( ALL ( dim_region ), [Workers], , DESC, DENSE )
+
+// Herfindahl-Hirschman index of regional concentration (0-10000)
+Regional HHI :=
+SUMX ( VALUES ( dim_region[region_code] ), ( [Region Share of National %] * 100 ) ^ 2 )
+
+// ---------- Activities / occupations ----------
+Activity Workers :=
+CALCULATE ( SUM ( fact_insured_activity[value] ), fact_insured_activity[nationality] = "Total", fact_insured_activity[sex] = "Total" )
+
+Activity Saudization % :=
+DIVIDE (
+    CALCULATE ( SUM ( fact_insured_activity[value] ), fact_insured_activity[nationality] = "Saudi", fact_insured_activity[sex] = "Total" ),
+    [Activity Workers]
+)
+
+Activity YoY % :=
+VAR p = MAX ( dim_period[period_index] )
+VAR py = CALCULATE ( [Activity Workers], REMOVEFILTERS ( dim_period ), dim_period[period_index] = p - 4 )
+RETURN DIVIDE ( [Activity Workers] - py, py )
+
+Occupation Workers :=
+CALCULATE ( SUM ( fact_insured_occupation[value] ), fact_insured_occupation[sex] = "Total" )
+// use with fact_insured_occupation[nationality] on a legend or slicer
+
+Professionals Saudization % :=
+DIVIDE (
+    CALCULATE ( SUM ( fact_insured_occupation[value] ), fact_insured_occupation[occupation_code] = "2", fact_insured_occupation[nationality] = "Saudi", fact_insured_occupation[sex] = "Total" ),
+    CALCULATE ( SUM ( fact_insured_occupation[value] ), fact_insured_occupation[occupation_code] = "2", fact_insured_occupation[nationality] = "Total", fact_insured_occupation[sex] = "Total" )
+)
+
+// ---------- Hiring flow ----------
+New Participants :=
+CALCULATE ( SUM ( fact_new_region[value] ), fact_new_region[nationality] = "Total", fact_new_region[sex] = "Total" )
+
+Saudi New Participants :=
+CALCULATE ( SUM ( fact_new_region[value] ), fact_new_region[nationality] = "Saudi", fact_new_region[sex] = "Total" )
+
+Saudi Share of New % := DIVIDE ( [Saudi New Participants], [New Participants] )
+
+Hiring Rate % := DIVIDE ( [New Participants], [Workers] )
+
+// ---------- Labour Force Survey ----------
+Saudi Unemployment % :=
+CALCULATE ( AVERAGE ( fact_unemployment_series[value] ), fact_unemployment_series[nationality] = "Saudi", fact_unemployment_series[sex] = "Total" ) / 100
+
+Saudi Female Unemployment % :=
+CALCULATE ( AVERAGE ( fact_unemployment_series[value] ), fact_unemployment_series[nationality] = "Saudi", fact_unemployment_series[sex] = "Female" ) / 100
+
+Regional Saudi Unemployment % :=
+CALCULATE ( AVERAGE ( fact_lfs_region[value] ), fact_lfs_region[measure] = "unemployment_rate", fact_lfs_region[nationality] = "Saudi", fact_lfs_region[sex] = "Total" ) / 100
+
+Avg Wage SAR := AVERAGE ( fact_wage[value] )
+
+Wage Ratio Saudi to Non-Saudi :=
+DIVIDE (
+    CALCULATE ( [Avg Wage SAR], fact_wage[nationality] = "Saudi" ),
+    CALCULATE ( [Avg Wage SAR], fact_wage[nationality] = "Non-Saudi" )
+)
+
+// ---------- Postings sample ----------
+Postings := COUNTROWS ( fact_posting )
+
+Data AI BI Postings := CALCULATE ( [Postings], fact_posting[is_data_ai_bi] = TRUE () )
+
+Data AI BI Share % := DIVIDE ( [Data AI BI Postings], [Postings] )
+
+Nationals Only Share % := DIVIDE ( CALCULATE ( [Postings], fact_posting[nationals_only] = TRUE () ), [Postings] )
+
+Postings With Skills % := DIVIDE ( CALCULATE ( [Postings], fact_posting[has_skills_field] = TRUE () ), [Postings] )
+
+Postings Without Salary % := DIVIDE ( CALCULATE ( [Postings], fact_posting[has_salary] = FALSE () ), [Postings] )
+
+Skill Mentions := COUNTROWS ( bridge_posting_skill )
+
+Skill Rank := RANKX ( ALL ( dim_skill[skill] ), [Skill Mentions], , DESC, DENSE )
