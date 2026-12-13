@@ -12,7 +12,15 @@ Built on:
 
 The pipeline downloads the data from the public website, reconciles it, loads it into a star schema and serves it through SQL, an interactive app and a Power BI build kit. A scheduled refresh checks for new quarters.
 
-![Overview](assets/screenshots/overview_en.png)
+<!-- media:start -->
+**Documentation:** English · [العربية](README.ar.md)
+
+![Demo of the app](assets/demo/saudi-job-insights-demo.gif)
+
+Full 1080p walkthrough (MP4): [assets/demo/saudi-job-insights-demo.mp4](assets/demo/saudi-job-insights-demo.mp4)
+
+**Live app:** not deployed yet. The Streamlit Community Cloud setup is in this repo (see Deployment).
+<!-- media:end -->
 
 ## Key findings (2026Q2; GASTAT data re-aggregated by the author)
 
@@ -85,6 +93,33 @@ flowchart LR
 
 Each table is found by its **title text**, not by sheet number, because sheet numbering changes between quarters. This keeps parsing working across all 22 workbooks.
 
+<!-- gallery:start -->
+## Screenshots
+
+Real captures of the running app at 1920 px width, taken with Playwright.
+
+### English interface
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/en/01_overview.png" alt="Overview: workforce, Saudization, unemployment"><br><sub>Overview: workforce, Saudization, unemployment</sub></td><td width="50%"><img src="assets/screenshots/en/02_regions.png" alt="Regions: workforce and Saudization by region"><br><sub>Regions: workforce and Saudization by region</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/03_occupations.png" alt="Occupations and economic activities"><br><sub>Occupations and economic activities</sub></td><td width="50%"><img src="assets/screenshots/en/04_wages.png" alt="Wages and pay gaps"><br><sub>Wages and pay gaps</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/05_trends.png" alt="Quarterly trends and forecast"><br><sub>Quarterly trends and forecast</sub></td><td width="50%"><img src="assets/screenshots/en/06_skills.png" alt="Skills demand from the labelled job-postings sample"><br><sub>Skills demand from the labelled job-postings sample</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/06_skills_classifier.png" alt="Role classifier applied to a typed job title"><br><sub>Role classifier applied to a typed job title</sub></td><td width="50%"><img src="assets/screenshots/en/07_data_sql.png" alt="Data sources, quality checks and SQL runner"><br><sub>Data sources, quality checks and SQL runner</sub></td></tr>
+</table>
+
+### Arabic interface (RTL)
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/ar/01_overview.png" alt="Overview: workforce, Saudization, unemployment"><br><sub>Overview: workforce, Saudization, unemployment</sub></td><td width="50%"><img src="assets/screenshots/ar/02_regions.png" alt="Regions: workforce and Saudization by region"><br><sub>Regions: workforce and Saudization by region</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/03_occupations.png" alt="Occupations and economic activities"><br><sub>Occupations and economic activities</sub></td><td width="50%"><img src="assets/screenshots/ar/04_wages.png" alt="Wages and pay gaps"><br><sub>Wages and pay gaps</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/05_trends.png" alt="Quarterly trends and forecast"><br><sub>Quarterly trends and forecast</sub></td><td width="50%"><img src="assets/screenshots/ar/06_skills.png" alt="Skills demand from the labelled job-postings sample"><br><sub>Skills demand from the labelled job-postings sample</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/06_skills_classifier.png" alt="Role classifier applied to a typed job title"><br><sub>Role classifier applied to a typed job title</sub></td><td width="50%"><img src="assets/screenshots/ar/07_data_sql.png" alt="Data sources, quality checks and SQL runner"><br><sub>Data sources, quality checks and SQL runner</sub></td></tr>
+</table>
+
+<p><img src="assets/screenshots/ar/mobile_home.png" width="260" alt="Mobile"><br><sub>Mobile view (Arabic)</sub></p>
+
+<!-- gallery:end -->
+
 ## Run it
 
 ```bash
@@ -99,6 +134,14 @@ pytest -q && ruff check .
 
 No API keys are needed. `.env.example` lists the optional settings.
 
+## Deployment
+
+The app runs on Streamlit Community Cloud (free). Choose New app, then this repository, branch `main`, main file `app/streamlit_app.py`, and Python 3.12. On first start it builds the SQLite warehouse from the committed GASTAT workbooks in `data/raw/`. No secrets are needed.
+
+## Tech stack
+
+Python 3.12 · pandas · NumPy · SciPy · scikit-learn · SQLite (CTEs, window functions, views) · Streamlit · Plotly · openpyxl · pytest · ruff · GitHub Actions (CI and monthly refresh) · Power BI (build kit)
+
 ## Repository map
 
 | Path | Contents |
@@ -110,12 +153,6 @@ No API keys are needed. `.env.example` lists the optional settings.
 | `reports/` | `metrics.json` (every number above) and figures |
 | `data/` | raw files with manifest, processed exports, labels. See [data/README.md](data/README.md) for sources, licences, the dictionary and quality checks |
 | `docs/` | [Arabic learning guide and interview Q&A](docs/GUIDE_AR.md), [career content](docs/CAREER_CONTENT.md) |
-
-## Screenshots
-
-| Regions | Skills & postings | Arabic (mobile) |
-|---|---|---|
-| ![](assets/screenshots/regions_en.png) | ![](assets/screenshots/skills_en.png) | ![](assets/screenshots/mobile_ar.png) |
 
 ## Limitations
 
@@ -131,3 +168,4 @@ No API keys are needed. `.env.example` lists the optional settings.
 - **Statistical data:** © General Authority for Statistics (GASTAT), reused under its use policy and modified as described in `data/README.md`. These are not official statistics.
 - **Postings:** rowharbor/gulf-jobs-dubai-uae-saudi, CC BY 4.0.
 - This is a personal portfolio project and is independent of any employer and of any other repository.
+

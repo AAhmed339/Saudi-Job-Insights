@@ -11,7 +11,15 @@
 
 تُنزَّل البيانات من الموقع العام، ثم تُطابَق وتُحمَّل في مخطط نجمي (Star Schema)، وتُعرض عبر SQL وتطبيق تفاعلي وحزمة بناء Power BI. ويوجد تحديث مجدول يبحث عن الأرباع الجديدة.
 
-![نظرة عامة](assets/screenshots/overview_ar.png)
+<!-- media:start -->
+**التوثيق:** [English](README.md) · العربية
+
+![عرض توضيحي للتطبيق](assets/demo/saudi-job-insights-demo.gif)
+
+فيديو العرض الكامل بدقة 1080p (‏MP4): [assets/demo/saudi-job-insights-demo.mp4](assets/demo/saudi-job-insights-demo.mp4)
+
+**التطبيق المباشر:** لم يُنشر بعد. ملفات النشر على Streamlit Community Cloud جاهزة (انظر قسم النشر).
+<!-- media:end -->
 
 ## أبرز النتائج (الربع الثاني 2026؛ بيانات الهيئة بعد إعادة التجميع)
 
@@ -44,6 +52,33 @@
   - تصنيف المسميات إلى 17 عائلة وظيفية بقواعد ثنائية اللغة.
   - دقة التصنيف على عينة اختبار موسومة يدويًا لم تُستخدم في التطوير: 71% (Macro-F1 0.68)، مقابل 15% لخط الأساس.
 
+<!-- gallery:start -->
+## صور التطبيق
+
+صور حقيقية من التطبيق بعرض 1920 بكسل، مأخوذة بأداة Playwright.
+
+### الواجهة العربية
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/ar/01_overview.png" alt="نظرة عامة: القوى العاملة والتوطين والبطالة"><br><sub>نظرة عامة: القوى العاملة والتوطين والبطالة</sub></td><td width="50%"><img src="assets/screenshots/ar/02_regions.png" alt="المناطق: القوى العاملة والتوطين حسب المنطقة"><br><sub>المناطق: القوى العاملة والتوطين حسب المنطقة</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/03_occupations.png" alt="المهن والأنشطة الاقتصادية"><br><sub>المهن والأنشطة الاقتصادية</sub></td><td width="50%"><img src="assets/screenshots/ar/04_wages.png" alt="الأجور والفجوات"><br><sub>الأجور والفجوات</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/05_trends.png" alt="الاتجاهات الربعية والتوقع"><br><sub>الاتجاهات الربعية والتوقع</sub></td><td width="50%"><img src="assets/screenshots/ar/06_skills.png" alt="الطلب على المهارات من عينة إعلانات الوظائف"><br><sub>الطلب على المهارات من عينة إعلانات الوظائف</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/06_skills_classifier.png" alt="مصنّف الأدوار على مسمى وظيفي مُدخل"><br><sub>مصنّف الأدوار على مسمى وظيفي مُدخل</sub></td><td width="50%"><img src="assets/screenshots/ar/07_data_sql.png" alt="مصادر البيانات وفحوص الجودة ومنفّذ SQL"><br><sub>مصادر البيانات وفحوص الجودة ومنفّذ SQL</sub></td></tr>
+</table>
+
+### الواجهة الإنجليزية
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/en/01_overview.png" alt="نظرة عامة: القوى العاملة والتوطين والبطالة"><br><sub>نظرة عامة: القوى العاملة والتوطين والبطالة</sub></td><td width="50%"><img src="assets/screenshots/en/02_regions.png" alt="المناطق: القوى العاملة والتوطين حسب المنطقة"><br><sub>المناطق: القوى العاملة والتوطين حسب المنطقة</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/03_occupations.png" alt="المهن والأنشطة الاقتصادية"><br><sub>المهن والأنشطة الاقتصادية</sub></td><td width="50%"><img src="assets/screenshots/en/04_wages.png" alt="الأجور والفجوات"><br><sub>الأجور والفجوات</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/05_trends.png" alt="الاتجاهات الربعية والتوقع"><br><sub>الاتجاهات الربعية والتوقع</sub></td><td width="50%"><img src="assets/screenshots/en/06_skills.png" alt="الطلب على المهارات من عينة إعلانات الوظائف"><br><sub>الطلب على المهارات من عينة إعلانات الوظائف</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/06_skills_classifier.png" alt="مصنّف الأدوار على مسمى وظيفي مُدخل"><br><sub>مصنّف الأدوار على مسمى وظيفي مُدخل</sub></td><td width="50%"><img src="assets/screenshots/en/07_data_sql.png" alt="مصادر البيانات وفحوص الجودة ومنفّذ SQL"><br><sub>مصادر البيانات وفحوص الجودة ومنفّذ SQL</sub></td></tr>
+</table>
+
+<p><img src="assets/screenshots/ar/mobile_home.png" width="260" alt="الجوال"><br><sub>العرض على الجوال</sub></p>
+
+<!-- gallery:end -->
+
 ## التشغيل
 
 ```bash
@@ -53,6 +88,12 @@ streamlit run app/streamlit_app.py      # أضف ?lang=ar للواجهة الع�
 python scripts/refresh_data.py          # تحديث البيانات من موقع الهيئة
 pytest -q
 ```
+
+## النشر
+
+يعمل التطبيق على Streamlit Community Cloud مجانًا:
+- اختر New app ثم هذا المستودع، والفرع `main`، والملف `app/streamlit_app.py`.
+- عند أول تشغيل يُبنى مستودع SQLite من ملفات الهيئة الموجودة في `data/raw/`.
 
 ## Power BI
 
@@ -72,3 +113,4 @@ pytest -q
 للتفاصيل: [دليل التعلم وأسئلة المقابلات](docs/GUIDE_AR.md) · [البيانات والجودة](data/README.md)
 
 </div>
+
