@@ -19,7 +19,7 @@ The pipeline downloads the data from the public website, reconciles it, loads it
 
 Full 1080p walkthrough (MP4): [assets/demo/saudi-job-insights-demo.mp4](assets/demo/saudi-job-insights-demo.mp4)
 
-**Live app:** not deployed yet. The Streamlit Community Cloud setup is in this repo (see Deployment).
+**Live app:** [saudi-job-insights.streamlit.app](https://saudi-job-insights.streamlit.app) (Streamlit Community Cloud, no sign-in needed). The free tier sleeps after a period without visits; the first load then takes up to a minute.
 <!-- media:end -->
 
 ## Key findings (2026Q2; GASTAT data re-aggregated by the author)
