@@ -22,6 +22,23 @@ Full 1080p walkthrough (MP4): [assets/demo/saudi-job-insights-demo.mp4](assets/d
 **Live app:** [saudi-job-insights.streamlit.app](https://saudi-job-insights.streamlit.app) (Streamlit Community Cloud, no sign-in needed). The free tier sleeps after a period without visits; the first load then takes up to a minute.
 <!-- media:end -->
 
+## Business problem and objectives
+
+Saudi labour-market figures are published as dozens of quarterly spreadsheets whose layout changes between releases. Comparing Saudization, unemployment and hiring across regions, occupations and time means rebuilding the same tables by hand each quarter, and published series sometimes contain errors.
+
+This project aims to:
+- turn every GASTAT release into one validated, queryable warehouse that refreshes itself when a new quarter appears;
+- give decision makers a bilingual view of Saudization, women's participation, unemployment, wages and regional concentration;
+- forecast Saudi employment with a model chosen by backtest, not by assumption;
+- read job ads for the skills and role families employers ask for, and state plainly what that small sample cannot show.
+
+## Main features
+
+- Automatic discovery and download of new GASTAT quarters, with SHA-256 manifest and reconciliation checks.
+- SQLite star schema, 5 analytical views and 13 named SQL queries; Power BI CSV exports and build kit.
+- Streamlit app with 7 pages in Arabic (RTL) and English, region picker, CSV export of the regional profile, live title classifier and an in-app SQL runner.
+- Trend tests, bootstrap intervals and a 5-model forecast backtest.
+
 ## Key findings (2026Q2; GASTAT data re-aggregated by the author)
 
 | Metric | Value |
@@ -39,7 +56,7 @@ Full 1080p walkthrough (MP4): [assets/demo/saudi-job-insights-demo.mp4](assets/d
 Findings with caveats:
 - **Unemployment and hiring by region.** Regions with higher Saudi unemployment show a slightly lower hiring rate (Spearman ρ = −0.29), but with only 13 regions the 95% bootstrap CI (−0.87 to 0.47) includes zero, so this is inconclusive.
 - **Sector growth.** ICT grew +47% YoY, but this coincides with a large activity reclassification ("Other / not specified" +162%), so sector growth rates for 2025–2026 are flagged.
-- **Postings sample (Saudi ads).** Engineering is the largest role family (27%). Data/AI/BI ads make up only 0.5% (95% CI 0.1–2.6%) of this one-week sample, so this is a weak signal. 10.9% of ads are nationals-only, against 8.4% in the UAE (Cohen's h = 0.09, negligible). Role mix differs between Saudi Arabia and the UAE (χ² = 45.5, p < 0.001, Cramér's V = 0.27).
+- **Postings sample (Saudi ads).** Engineering is the largest role family (27%). Data/AI/BI ads make up only 0.5% (95% CI 0.1–2.6%) of this one-week sample, so this is a weak signal. 10.9% of ads are nationals-only, against 8.4% in the UAE (Cohen's h = 0.09, negligible). Role mix differs between Saudi Arabia and the UAE (χ² = 52.2, dof = 13, p < 0.001, Cramér's V = 0.29).
 - **Salary.** The postings source has no salary field, so 100% of ads carry no salary and disclosure cannot be measured from it. Official LFS wages are used for pay analysis instead.
 
 ## Statistical and modelling methods
@@ -152,7 +169,7 @@ Python 3.12 · pandas · NumPy · SciPy · scikit-learn · SQLite (CTEs, window 
 | `app/` | Streamlit app with 7 pages: overview, regions, occupations & sectors, wages, trends & forecast, skills & postings, data & refresh |
 | `reports/` | `metrics.json` (every number above) and figures |
 | `data/` | raw files with manifest, processed exports, labels. See [data/README.md](data/README.md) for sources, licences, the dictionary and quality checks |
-| `docs/` | [Arabic learning guide and interview Q&A](docs/GUIDE_AR.md), [career content](docs/CAREER_CONTENT.md) |
+| `docs/` | [Arabic learning guide and interview Q&A](docs/GUIDE_AR.md) |
 
 ## Limitations
 
@@ -168,4 +185,10 @@ Python 3.12 · pandas · NumPy · SciPy · scikit-learn · SQLite (CTEs, window 
 - **Statistical data:** © General Authority for Statistics (GASTAT), reused under its use policy and modified as described in `data/README.md`. These are not official statistics.
 - **Postings:** rowharbor/gulf-jobs-dubai-uae-saudi, CC BY 4.0.
 - This is a personal portfolio project and is independent of any employer and of any other repository.
+
+## Author
+
+**Ahmed Aljabri**: Data Analytics · Business Intelligence · Artificial Intelligence
+
+GitHub: [AAhmed339](https://github.com/AAhmed339) · Portfolio: [aahmed339.github.io](https://aahmed339.github.io)
 

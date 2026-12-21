@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -24,6 +25,7 @@ from saudijobs.skills import extract_skills, role_family  # noqa: E402
 st.set_page_config(page_title="Saudi Job Insights", page_icon="📊", layout="wide")
 
 GREEN, DEEP, SAND, CREAM, INK, CLAY, MUTED = "#006C35", "#004D26", "#C8A96A", "#FAF7F0", "#1F2A24", "#B5562C", "#6B7A70"
+NUM = re.compile(r"[+\-−]?\d[\d,.]*%?")
 SEQ = [GREEN, SAND, CLAY, "#4E8F6A", "#8C6D3F", "#2F5D50", "#D9C39A", "#7A3E22"]
 
 
@@ -40,14 +42,17 @@ html, body, [class*="css"], .stMarkdown, button, input, textarea, select {{ font
 .hero h1 {{ color: white; font-weight: 800; font-size: 1.9rem; margin: 0; padding: 0; letter-spacing: -.01em; }}
 .hero p {{ margin: 4px 0 0 0; color: #E8DFC9; }}
 div[role="radiogroup"] {{ gap: 4px; flex-wrap: wrap; }}
-div[role="radiogroup"] > label {{ background: white; border: 1px solid #E2D6BC; border-radius: 4px; padding: 4px 12px; }}
+div[role="radiogroup"] > label {{ background: white; border: 1px solid #E2D6BC; border-radius: 4px; padding: 4px 12px; gap: 6px; }}
 div[role="radiogroup"] > label:has(input:checked) {{ background: {INK}; border-color: {INK}; }}
 div[role="radiogroup"] > label:has(input:checked) p {{ color: {SAND}; font-weight: 700; }}
-.kpi {{ background: white; border-top: 4px solid {GREEN}; border-radius: 4px; padding: 12px 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); min-height: 104px; }}
+.kpi {{ background: white; border-top: 4px solid {GREEN}; border-radius: 4px; padding: 12px 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); min-height: 104px; margin-bottom: 12px; }}
 .kpi.alt {{ border-top-color: {SAND}; }} .kpi.warn {{ border-top-color: {CLAY}; }}
 .kpi .l {{ font-size: .8rem; color: {MUTED}; text-transform: none; }}
 .kpi .v {{ font-size: 1.7rem; font-weight: 800; color: {INK}; line-height: 1.25; direction: ltr; unicode-bidi: isolate; }}
-.kpi .d {{ font-size: .8rem; color: {GREEN}; direction: ltr; unicode-bidi: isolate; }}
+.kpi .d {{ font-size: .8rem; color: {GREEN}; }}
+.kpi .d bdi {{ direction: ltr; unicode-bidi: isolate; }}
+[data-testid="stDecoration"] {{ display: none; }}
+header[data-testid="stHeader"] {{ background: transparent; }}
 .kpi .d.neg {{ color: {CLAY}; }}
 .note {{ background: #F3ECDD; border-{'right' if rtl else 'left'}: 4px solid {SAND}; padding: 8px 12px; border-radius: 4px; font-size: .88rem; margin: 6px 0 10px 0; }}
 .sec {{ font-weight: 800; color: {DEEP}; font-size: 1.1rem; margin: 14px 0 4px 0; }}
@@ -79,12 +84,14 @@ def fig_style(fig: go.Figure, h: int = 360) -> go.Figure:
     fig.update_layout(height=h, margin=dict(l=10, r=10, t=30, b=10), paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="white",
                       font=dict(family="Tajawal, Inter, sans-serif", color=INK), legend=dict(orientation="h", y=-0.18, title=None),
                       colorway=SEQ)
-    fig.update_xaxes(gridcolor="#EEE7D8")
+    fig.update_xaxes(gridcolor="#EEE7D8", nticks=14)
     fig.update_yaxes(gridcolor="#EEE7D8")
     return fig
 
 
 def kpi(col, label: str, value: str, delta: str = "", kind: str = "", neg: bool = False) -> None:
+    # Keep signed numbers such as "+8.7%" in left-to-right order inside Arabic text.
+    delta = NUM.sub(lambda m: f"<bdi>{m.group(0)}</bdi>", delta)
     col.markdown(f'<div class="kpi {kind}"><div class="l">{label}</div><div class="v">{value}</div>'
                  f'<div class="d {"neg" if neg else ""}">{delta}</div></div>', unsafe_allow_html=True)
 
@@ -148,6 +155,11 @@ def page_regions(ar: bool) -> None:
                         t("hiring_rate", ar) + " %", t("saudi_new", ar) + " %", t("unemp", ar) + " %"]
         st.dataframe(show.style.format({show.columns[1]: "{:,.0f}"} | {c: "{:.1f}" for c in show.columns[2:]})
                      .background_gradient(subset=[show.columns[2]], cmap="Greens"), hide_index=True, use_container_width=True, height=493)
+        st.download_button(t("download_csv", ar), show.to_csv(index=False).encode("utf-8-sig"),
+                           file_name=f"saudi_regions_{metrics().get('kpis', {}).get('period', 'latest')}.csv", mime="text/csv",
+                           key="regcsv")
+    else:
+        st.warning(t("no_export", ar))
     a, b = st.columns(2)
     with a:
         st.markdown(f'<div class="sec">{t("region_trend", ar)}</div>', unsafe_allow_html=True)
@@ -243,8 +255,8 @@ def page_wages(ar: bool) -> None:
     k = metrics().get("kpis", {})
     c = st.columns(3)
     kpi(c[0], t("wage_saudi", ar), fmt_int(k["avg_wage_saudi_sar"]))
-    kpi(c[1], t("wage_saudi", ar).replace("Saudi", "non-Saudi").replace("السعودي", "غير السعودي"), fmt_int(k["avg_wage_non_saudi_sar"]), kind="alt")
-    kpi(c[2], "Saudi ÷ non-Saudi" if not ar else "نسبة أجر السعودي إلى غير السعودي", f"{k['avg_wage_ratio_saudi_to_non_saudi']:.2f}×", kind="alt")
+    kpi(c[1], t("wage_non_saudi", ar), fmt_int(k["avg_wage_non_saudi_sar"]), kind="alt")
+    kpi(c[2], t("wage_ratio", ar), f"{k['avg_wage_ratio_saudi_to_non_saudi']:.2f}×", kind="alt")
     st.markdown(f'<div class="note">{t("wage_note", ar)}</div>', unsafe_allow_html=True)
     lab = (lambda m: EDU_AR.get(m, m)) if ar else (lambda m: m)
     a, b = st.columns([3, 2])
